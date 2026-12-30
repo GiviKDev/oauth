@@ -2,7 +2,10 @@
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download/dotnet/11.0)
+  matching [global.json](global.json)
+- [ASP.NET Core 10 runtime](https://dotnet.microsoft.com/download/dotnet/10.0)
+  for the .NET 10 test runs
 - [pre-commit](https://pre-commit.com/) (`brew install pre-commit`)
 
 ## Getting Started
@@ -11,6 +14,7 @@
 git clone https://github.com/givikdev/oauth.git
 cd oauth
 make setup
+dotnet tool restore
 ```
 
 ## Development Workflow
@@ -46,7 +50,7 @@ chore: update NuGet packages
 | `make setup` | Install pre-commit hooks |
 | `make dotnet-build` | Build the solution |
 | `make dotnet-rebuild` | Clean rebuild |
-| `make dotnet-test` | Run all tests |
+| `make dotnet-test` | Run tests on .NET 10 and 11 |
 | `make dotnet-format` | Auto-fix formatting |
 | `make pre-commit` | Full verification (format + rebuild + test) |
 

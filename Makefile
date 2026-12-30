@@ -44,8 +44,8 @@ dotnet-rebuild: ## Clean and rebuild
 dotnet-test: ## Run all tests
 	dotnet test --solution $(SLN) --no-build
 
-dotnet-coverage: ## Run tests with code coverage (Cobertura XML)
-	dotnet dotnet-coverage collect --include-files "tests/OAuth.Tests/bin/Debug/net10.0/GiviKDev.OAuth.dll" --output coverage.cobertura.xml --output-format cobertura "dotnet test --solution $(SLN) --no-build"
+dotnet-coverage: ## Collect .NET 11 core coverage (Cobertura XML)
+	dotnet dotnet-coverage collect --include-files "tests/OAuth.Tests/bin/Debug/net11.0/GiviKDev.OAuth.dll" --output coverage.cobertura.xml --output-format cobertura "dotnet test --solution $(SLN) --framework net11.0 --no-build"
 
 dotnet-format: ## Format .NET code
 	dotnet format $(SLN) --severity info

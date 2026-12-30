@@ -127,7 +127,9 @@ app.MapMcp().RequireAuthorization();
 - [Test projects](tests/)
 - [Security policy](SECURITY.md)
 
-Run the existing build and test targets from the repository root:
+All three packages target .NET 10 and .NET 11. Use the .NET 11 SDK
+and install the ASP.NET Core 10 runtime to test both targets.
+Run these commands from the repository root.
 
 ```bash
 make dotnet-build
