@@ -54,7 +54,7 @@ errors — the facade is transparent.
 
 ## Stack
 
-- .NET 10 / C# 14
+- .NET 11 SDK targeting .NET 10 and .NET 11. Keep shared code compatible with C# 14.
 - ASP.NET Core minimal APIs
 - `ModelContextProtocol.AspNetCore` (MCP package only)
 - No `Microsoft.Identity.Web` dependency

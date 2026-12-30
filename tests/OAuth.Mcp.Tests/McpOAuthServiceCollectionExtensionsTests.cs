@@ -25,7 +25,7 @@ public sealed class McpOAuthServiceCollectionExtensionsTests
         builder.Services.AddOAuthMcp();
 
         builder.Services.AddMcpServer()
-            .WithHttpTransport(opts => opts.Stateless = true);
+            .WithHttpTransport();
 
         WebApplication app = builder.Build();
         app.UseAuthentication();
